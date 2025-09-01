@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+      <!-- Header Section -->
+  <header>
+    <div class="logo">Faizan</div>
+    <nav class="navBar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+
+        <!-- Dropdown Menu -->
+        <li class="dropdown">
+          <a href="#" class="drop-btn">Projects</a>
+          <ul class="dropdown-content">
+            <li><a href="waether.html">Weather App</a></li>
+            <li><a href="password.html">Password Generator</a></li>
+          </ul>
+        </li>
+
+        <li><a href="skill.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section id="skills">
+  <h2>My Skills</h2>
+  <div class="skills-container">
+
+    <div class="skill">
+      <h3>HTML</h3>
+      <div class="bar">
+        <div class="progress html"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <h3>CSS</h3>
+      <div class="bar">
+        <div class="progress css"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <h3>JavaScript</h3>
+      <div class="bar">
+        <div class="progress js"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <h3>Bootstrap</h3>
+      <div class="bar">
+        <div class="progress bootstrap"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <h3>Git & GitHub</h3>
+      <div class="bar">
+        <div class="progress git"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <h3>React.js</h3>
+      <div class="bar">
+        <div class="progress react"></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-container">
+    <p>© 2025 Faizan Chaudhary | All Rights Reserved</p>
+
+    <!-- Contact Info -->
+    <div class="footer-contact">
+      <p><i class="fas fa-phone"></i> +91 7037278244</p>
+      <p><i class="fas fa-envelope"></i> faizanchaudhary060@gmail.com</p>
+    </div>
+
+    <!-- Social Media Links -->
+    <div class="footer-social">
+      <a href="https://www.facebook.com/faizan.rajput.5851127" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/mr_faiz_rajput_12?igsh=YXM1eWRrbngzNm1m" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/yourwhatsapplink" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://x.com/FaizuChaudhry12?t=0pmB7WmwsSUIG3kLAjq19g&s=08" target="_blank"><i class="fab fa-twitter"></i></a>
+    </div>
+  </div>
+</footer>
+
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const dropdown = document.querySelector(".dropdown");
+      const dropBtn = dropdown.querySelector(".drop-btn");
+
+      dropBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        dropdown.classList.toggle("active");
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!dropdown.contains(e.target)) {
+          dropdown.classList.remove("active");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faizan Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="">
+
+  <!-- Font Awesome Icons for Social Media -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Faizan</div>
+    <nav class="navBar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+
+        <!-- Dropdown Menu -->
+        <li class="dropdown">
+          <a href="#" class="drop-btn">Projects</a>
+          <ul class="dropdown-content">
+            <li><a href="waether.html">Weather App</a></li>
+            <li><a href="password.html">Password Generator</a></li>
+          </ul>
+        </li>
+
+        <li><a href="skill.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="container">
+    <div class="main">
+      <!-- Left Section -->
+      <div class="left">
+        <h3>Hello!</h3>
+        <h1>I'm Faizan Chaudhary</h1>
+        <h2>And I'm a Web Developer</h2>
+        <p>
+          I am a dedicated and enthusiastic web developer with a passion for creating
+          responsive and visually appealing websites that solve real-world problems.
+        </p>
+        <a href="Faizan_Chaudhary_CV_Updated.pdf" download="Faizan_Chaudhary_CV.pdf">
+          <button id="btn">Download CV</button>
+        </a>
+
+
+
+        <!-- Social Media Buttons -->
+        <div class="social-links">
+          <a href="https://www.facebook.com/faizan.rajput.5851127" target="_blank"><i class="fab fa-facebook"></i></a>
+          <a href="https://www.instagram.com/mr_faiz_rajput_12?igsh=YXM1eWRrbngzNm1m" target="_blank"><i
+              class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/917037278244" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://x.com/FaizuChaudhry12?t=0pmB7WmwsSUIG3kLAjq19g&s=08" target="_blank"><i
+              class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- Right Section -->
+      <div class="right">
+        <img src="portfolio2.jpg" alt="Faizan's photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <p>© 2025 Faizan Chaudhary | All Rights Reserved</p>
+
+      <!-- Contact Info -->
+      <div class="footer-contact">
+        <p><i class="fas fa-phone"></i> +91 7037278244</p>
+        <p><i class="fas fa-envelope"></i> faizanchaudhary060@gmail.com</p>
+      </div>
+
+      <!-- Social Media Links -->
+      <div class="addIcon">
+        <a href="https://github.com/faizanchaudhary07" target="_blank">
+          <i class="fa-brands fa-square-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/faizan-chaudhary-%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB-6bb09535b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+          target="_blank">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Dropdown JS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const dropdown = document.querySelector(".dropdown");
+      const dropBtn = dropdown.querySelector(".drop-btn");
+
+      dropBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        dropdown.classList.toggle("active");
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!dropdown.contains(e.target)) {
+          dropdown.classList.remove("active");
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>
